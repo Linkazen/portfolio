@@ -1,30 +1,21 @@
 // React-Icons
-$default-react-icon-hover-colour: rgb(60, 60, 60);
+$default-react-icon-hover-colour: #e7eb00;
 $default-react-icon-hover-opacity: 0.78;
 
-@mixin icons-theming($hover-colour, $alpha) {
-  .PortfolioIcon {
-    width: 2em;
-    height: 2em;
-    border-radius: 20%;
-    background-color: rgba($hover-colour, 0);
-    padding: 5px;
-    transition: background-color 0.4s;
-  }
-
-  .PortfolioIcon:hover {
-    background-color: rgba($hover-colour, $alpha);
-  }
-}
-
 // Main Portfolio
-$default-project-tile-background-colour: grey;
-$default-background-colour: #808080b0;
+$default-project-tile-background-colour: floralwhite;
 
-@mixin buttons-theming {
-  Button {
-    border: 0.1em solid lightgray;
-    border-radius: 10%;
-    box-shadow: none;
-  }
+@mixin icons-theming($hover-colour, $alpha) {
+    .PortfolioIcon {
+        width: 2em;
+        height: 2em;
+        border-radius: 20%;
+        background-color: rgba($hover-colour, 0);
+        padding: 5px;
+        transition: background-color 0.4s;
+    }
+
+    .PortfolioIcon:hover {
+        background-color: rgba($hover-colour, $alpha);
+    }
 }
